@@ -21,3 +21,5 @@ Series of talks aimed at a broader audience than the tech community:
 - [HackerspaceSG calendar](https://hackerspace.sg/calendar/)
 - [HackerspaceSG mailing list](https://groups.google.com/forum/#!forum/hackerspacesg).
 - [The List](http://thelist.sg/add-an-event/).
+- Perhaps the [Barcamp Singapore page](https://www.facebook.com/groups/barcampsingapore/)
+- Invite people who attended previous HATs and Barcamps.
