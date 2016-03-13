@@ -12,6 +12,11 @@ Series of talks aimed at a broader audience than the tech community:
 
 - 8-10PM on the 3rd Wednesday of each month
 
+## Recruiting
+
+- Once speakers have agreed to speak, create a Facebook chat with Roland/Luther/Chew Lin and the speakers.
+- Remember to ask for consent to be recorded and for the video to be uploaded to https://engineers.sg/ under CC-BY, typically by adding Michael to the chat and asking there.
+
 ## Promotion
 
 - Facebook Events created on the [HackerspaceSG Awesome Talks page](https://www.facebook.com/HackerspaceSGAwesomeTalks/).
