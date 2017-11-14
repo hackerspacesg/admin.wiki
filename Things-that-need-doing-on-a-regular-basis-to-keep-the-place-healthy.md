@@ -3,7 +3,6 @@
 ## Sustainability
 - Intra-community communication (Messenger, Google Group, IRC channel, GitHub) [Community](https://wiki.hackerspaces.org/The_Community_Pattern)
 - Public communication (social media, media enquiries, contact@ email, WWW, DNS)
-
 - Risk management, compliance, book-keeping, accounting
 - PayPal withdrawals
 - Payments: GIRO and cheques
