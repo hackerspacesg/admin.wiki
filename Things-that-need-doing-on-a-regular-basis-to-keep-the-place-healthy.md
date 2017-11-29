@@ -32,6 +32,7 @@
 - Fridge disgorgement
 - Maintaining stocks (cleaning products, drinks, ...)
 - Correct use of the dishwasher (including rinse-aid; oxide-coating the glassware is disgusting)
+- Emptying the garbage bins
 ### Weekly
 - Cleaning of the space
 - Queueing and removal of old hardware [Old Hardware](https://wiki.hackerspaces.org/The_Old_Hardware_Pattern)
