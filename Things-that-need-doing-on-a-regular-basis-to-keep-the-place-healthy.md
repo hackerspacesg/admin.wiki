@@ -36,6 +36,8 @@
 ### Weekly
 - Cleaning of the space
 - Queueing and removal of old hardware [Old Hardware](https://wiki.hackerspaces.org/The_Old_Hardware_Pattern)
+### Every Two Months
+- Hold a plenum
 ### Quarterly
 - Maintenance of the air-conditioning units
 - Cleaning of the carpet (?)
