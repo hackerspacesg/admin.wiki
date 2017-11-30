@@ -10,7 +10,7 @@ Here is a suggested approach.
 - Recruit volunteers to fill vacant posts:
 	- Announcements on the mailing list / blog / social media and at plena are appropriate. It may also be appropriate to include polite comment about the person who has resigned if they wish.
 	- Privately approaching potential candidates individually and sounding them out is also usually appropriate but bear in mind that **you're looking for a volunteer who wants to do the thing, not someone to cajole into doing it**.
-	- Arrowing is NEVER appropriate. Have you tried to persuade a cat to do thing that they did not want to do? Don't do that.
+	- Arrowing is **NEVER** appropriate. Have you tried to persuade a cat to do thing that they did not want to do? Don't do that.
 	- Similarly, publicly naming a potential candidate is not OK; allow them to volunteer before naming them in public rather than risk shaming them. Discussing potential volunteers privately is fine; discussion in plenum may be OK (use discretion!), but potential candidates named this way should not be minuted.
 - Coordinate the process to seek confirmation of additional terms a month or two prior to the end of the volunteer's current term.
 
