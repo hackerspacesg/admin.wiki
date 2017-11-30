@@ -1,6 +1,7 @@
 (headings per [Design Patterns for Hackerspaces](https://wiki.hackerspaces.org/Design_Patterns))
 
 ## Sustainability
+- Perhaps: [Cat Herd](https://github.com/hackerspacesg/admin/wiki/Cat-Herd)
 - Intra-community communication (Messenger, Google Group, IRC channel, GitHub) [Community](https://wiki.hackerspaces.org/The_Community_Pattern)
 - Public communication (social media, media enquiries, contact@ email, WWW, DNS)
 - Risk management, compliance, book-keeping, accounting
